@@ -3,7 +3,7 @@
 
 *Last updated: November 6, 2026*
 
-This policy explains what data the PokerOdds app for iOS and Android ("the app") handles. The app is provided by Samad Pour, Kurvenstrasse 1, 9062 Lustmühle, Switzerland ("we"), who is responsible for the data described here.
+This policy explains what data the PokerOdds app for iOS and Android ("the app") handles. The app is provided by Samad Pour, Switzerland ("we"), who is responsible for the data described here.
 
 ## The short version
 
@@ -16,7 +16,7 @@ This policy explains what data the PokerOdds app for iOS and Android ("the app")
 
 To ask us to delete your PokerOdds data:
 
-1. Email [YOUR EMAIL ADDRESS] with the subject "PokerOdds data deletion".
+1. Email samad.pour.dev@gmail.com with the subject "PokerOdds data deletion".
 2. Include your Google Play order number or Apple receipt, so we can find your anonymous record.
 3. We'll confirm when your data has been deleted, within 30 days.
 
