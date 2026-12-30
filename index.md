@@ -3,7 +3,7 @@
 
 *Last updated: November 6, 2026*
 
-This policy explains what data the PokerOdds app for iOS and Android ("the app") handles. The app is provided by Samad Pour, Switzerland ("we"), who is responsible for the data described here.
+This policy explains what data the PokerOdds app for iOS and Android ("the app") handles. The app is provided by besam, Switzerland ("we"), who is responsible for the data described here.
 
 ## The short version
 
